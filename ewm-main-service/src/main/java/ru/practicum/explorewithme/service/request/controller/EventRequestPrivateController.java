@@ -29,4 +29,5 @@ public class EventRequestPrivateController {
                                                               @RequestBody EventRequestStatusUpdateRequest request) {
         return eventRequestService.updateEventRequests(userId, eventId, request);
     }
+
 }
